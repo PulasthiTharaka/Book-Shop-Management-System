@@ -1,0 +1,21 @@
+# Build output
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+bin/
+obj/
+
+# Runtime data files (contain customer details)
+*.dat
+
+# Code::Blocks / IDE
+*.depend
+*.layout
+.vs/
+.vscode/
+.idea/
+
+# Local configuration
+.env
