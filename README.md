@@ -91,3 +91,7 @@ This is a learning project, not production software:
 - Payments are simulated. **Do not enter real card details.** Only the last four digits are saved, and the CVC is not.
 - Customer passwords are stored in plain text, and "Find Password" displays them.
 - It supports one user at a time.
+
+## Credits
+
+Designed and developed by [Pulasthi Tharaka](https://github.com/PulasthiTharaka) as a first-year university project.
